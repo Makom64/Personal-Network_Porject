@@ -538,7 +538,7 @@ MonoBehaviour:
   NetworkConfig:
     ProtocolVersion: 0
     NetworkTransport: {fileID: 944340770}
-    PlayerPrefab: {fileID: 0}
+    PlayerPrefab: {fileID: 4711595930019930060, guid: a03cd04d76c5dd149b33ee68bcd08f45, type: 3}
     Prefabs:
       NetworkPrefabsLists:
       - {fileID: 11400000, guid: 4b370c9d5b023794a98eb99083110e81, type: 2}
@@ -700,6 +700,22 @@ PrefabInstance:
     - target: {fileID: 2868638533409432337, guid: a03cd04d76c5dd149b33ee68bcd08f45, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3951578465461932006, guid: a03cd04d76c5dd149b33ee68bcd08f45, type: 3}
+      propertyPath: m_InScenePlaced
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3951578465461932006, guid: a03cd04d76c5dd149b33ee68bcd08f45, type: 3}
+      propertyPath: GlobalObjectIdHash
+      value: 1294423534
+      objectReference: {fileID: 0}
+    - target: {fileID: 3951578465461932006, guid: a03cd04d76c5dd149b33ee68bcd08f45, type: 3}
+      propertyPath: SceneMigrationSynchronization
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3951578465461932006, guid: a03cd04d76c5dd149b33ee68bcd08f45, type: 3}
+      propertyPath: InScenePlacedSourceGlobalObjectIdHash
+      value: 3893982027
       objectReference: {fileID: 0}
     - target: {fileID: 4711595930019930060, guid: a03cd04d76c5dd149b33ee68bcd08f45, type: 3}
       propertyPath: m_Name
