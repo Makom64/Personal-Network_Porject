@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 2868638533409432337}
   - component: {fileID: -8204853482960873168}
   - component: {fileID: 3951578465461932006}
+  - component: {fileID: 6422394960762446352}
   m_Layer: 0
   m_Name: Cyborg
   m_TagString: Untagged
@@ -69,7 +70,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d5a57f767e5e46a458fc5d3c628d0cbb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.Netcode.Runtime::Unity.Netcode.NetworkObject
-  GlobalObjectIdHash: 0
+  GlobalObjectIdHash: 2684060135
   InScenePlacedSourceGlobalObjectIdHash: 0
   m_InScenePlacedDisabledByDefault: 0
   DeferredDespawnTick: 0
@@ -84,6 +85,23 @@ MonoBehaviour:
   AutoObjectParentSync: 1
   SyncOwnerTransformWhenParented: 1
   AllowOwnerToParent: 0
+--- !u!114 &6422394960762446352
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4711595930019930060}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a89688f05beb9d04ead7f73eaa1cad04, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerController
+  ShowTopMostFoldoutHeaderGroup: 1
+  _moveAction: {fileID: 2464057816433174964, guid: e60a16d2a9297c64aa74e543cec57f7b, type: 3}
+  _moveSpeed: 3
+  _color: {r: 0, g: 0, b: 0, a: 0}
+  _renderer: {fileID: 466864085158886736}
 --- !u!1001 &1128236382227907768
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -157,6 +175,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b98bb712e4b64d04e99646b06f333969, type: 3}
+--- !u!137 &466864085158886736 stripped
+SkinnedMeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 707891331658529256, guid: b98bb712e4b64d04e99646b06f333969, type: 3}
+  m_PrefabInstance: {fileID: 1128236382227907768}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &586299725391635283 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: b98bb712e4b64d04e99646b06f333969, type: 3}
