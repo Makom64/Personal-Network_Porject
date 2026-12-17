@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using Unity.Netcode;
 using UnityEngine;
@@ -23,6 +24,19 @@ public class Coin : NetworkBehaviour
     public override void OnNetworkSpawn()
     {
         StartCoinLifeTime();
+    }
+
+    private void OnTriggerEnter(Collider other)
+    {
+        TryCollect(other);
+    }
+
+    private void TryCollect(Collider other)
+    {
+        if (!IsServer || !IsSpawned) return;
+        if (!other.TryGetComponent(out PlayerStats stats)) return;
+        stats.AddScore(1);
+        NetworkObject.Despawn();
     }
 
     private void StartCoinLifeTime()

@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 2868638533409432337}
   - component: {fileID: -8204853482960873168}
   - component: {fileID: 3951578465461932006}
+  - component: {fileID: 1935252195417420272}
   - component: {fileID: 6422394960762446352}
   - component: {fileID: 4306084019137420361}
   m_Layer: 0
@@ -52,7 +53,7 @@ CapsuleCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 2
@@ -87,6 +88,19 @@ MonoBehaviour:
   AutoObjectParentSync: 1
   SyncOwnerTransformWhenParented: 1
   AllowOwnerToParent: 0
+--- !u!114 &1935252195417420272
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4711595930019930060}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fddd700a1d8de9441bc9c7fb595580e0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerStats
+  ShowTopMostFoldoutHeaderGroup: 1
 --- !u!114 &6422394960762446352
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -162,6 +176,7 @@ GameObject:
   - component: {fileID: 5913928166210871348}
   - component: {fileID: 2005423050135112957}
   - component: {fileID: 5660509659023118062}
+  - component: {fileID: 8398559636792449799}
   m_Layer: 5
   m_Name: Score_Canvas
   m_TagString: Untagged
@@ -252,6 +267,20 @@ MonoBehaviour:
   m_BlockingMask:
     serializedVersion: 2
     m_Bits: 4294967295
+--- !u!114 &8398559636792449799
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5963458814339460972}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aba6f35b7eb10aa44b5e4688ad059a04, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerScoreBoard
+  ShowTopMostFoldoutHeaderGroup: 1
+  _scoreText: {fileID: 1939816667921899891}
 --- !u!1 &7103180769045332449
 GameObject:
   m_ObjectHideFlags: 0
