@@ -79,6 +79,7 @@ public class PlayerController : NetworkBehaviour
         _moveDirection = new Vector3(ctx.ReadValue<Vector2>().x,
             0.0f,
             ctx.ReadValue<Vector2>().y);
+        transform.forward = _moveDirection;
     }
 
     private void OnStopMove(InputAction.CallbackContext ctx)
