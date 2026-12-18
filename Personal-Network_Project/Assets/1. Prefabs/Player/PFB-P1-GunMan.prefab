@@ -16,7 +16,7 @@ GameObject:
   - component: {fileID: 5907660166882764432}
   - component: {fileID: -8204853482960873168}
   - component: {fileID: -4744572569240860300}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: PFB-P1-GunMan
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -52,7 +52,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d5a57f767e5e46a458fc5d3c628d0cbb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.Netcode.Runtime::Unity.Netcode.NetworkObject
-  GlobalObjectIdHash: 3893982027
+  GlobalObjectIdHash: 2684060135
   InScenePlacedSourceGlobalObjectIdHash: 0
   m_InScenePlacedDisabledByDefault: 0
   DeferredDespawnTick: 0
@@ -167,7 +167,7 @@ Rigidbody:
     m_Bits: 0
   m_ExcludeLayers:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 128
   m_ImplicitCom: 1
   m_ImplicitTensor: 1
   m_UseGravity: 1
@@ -208,7 +208,7 @@ Animator:
   m_GameObject: {fileID: 4711595930019930060}
   m_Enabled: 1
   m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: 0fd2c80ed6057fb40babbf6519e01a6d, type: 2}
+  m_Controller: {fileID: 0}
   m_CullingMode: 0
   m_UpdateMode: 0
   m_ApplyRootMotion: 0
@@ -233,7 +233,7 @@ GameObject:
   - component: {fileID: 2005423050135112957}
   - component: {fileID: 5660509659023118062}
   - component: {fileID: 8398559636792449799}
-  m_Layer: 5
+  m_Layer: 7
   m_Name: Score_Canvas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -348,7 +348,7 @@ GameObject:
   - component: {fileID: 7595987634605728520}
   - component: {fileID: 6343495112257607579}
   - component: {fileID: 4300734538961110104}
-  m_Layer: 5
+  m_Layer: 7
   m_Name: Score_Board
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -424,7 +424,7 @@ GameObject:
   - component: {fileID: 8067880438594983643}
   - component: {fileID: 8981519270595805400}
   - component: {fileID: 1939816667921899891}
-  m_Layer: 5
+  m_Layer: 7
   m_Name: Score_Text
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -598,9 +598,49 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7670638196022979519, guid: bb4aadc4f0fd0ff4b831bff82f779f2c, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: -7134394785105016132, guid: bb4aadc4f0fd0ff4b831bff82f779f2c, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: -5151492872390713093, guid: bb4aadc4f0fd0ff4b831bff82f779f2c, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: -5069531478518834764, guid: bb4aadc4f0fd0ff4b831bff82f779f2c, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: bb4aadc4f0fd0ff4b831bff82f779f2c, type: 3}
       propertyPath: m_Name
       value: Model-P1-GunMan
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: bb4aadc4f0fd0ff4b831bff82f779f2c, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 3250163066507786643, guid: bb4aadc4f0fd0ff4b831bff82f779f2c, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 4361710834771507933, guid: bb4aadc4f0fd0ff4b831bff82f779f2c, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 5788240856288092216, guid: bb4aadc4f0fd0ff4b831bff82f779f2c, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 8303906797054990637, guid: bb4aadc4f0fd0ff4b831bff82f779f2c, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 8908311948669537042, guid: bb4aadc4f0fd0ff4b831bff82f779f2c, type: 3}
+      propertyPath: m_Layer
+      value: 7
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
